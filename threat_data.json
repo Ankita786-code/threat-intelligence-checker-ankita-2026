@@ -1,0 +1,22 @@
+{
+  "malicious_ips": [
+    "185.220.101.1",
+    "45.95.147.10",
+    "103.21.244.0"
+  ],
+  "malicious_domains": [
+    "badsite.com",
+    "malicious-login.net",
+    "phishing-alert.org"
+  ],
+  "malicious_urls": [
+    "http://badsite.com/login",
+    "http://malicious-login.net/verify",
+    "http://phishing-alert.org/update"
+  ],
+  "malicious_hashes": [
+    "44d88612fea8a8f36de82e1278abb02f",
+    "e2fc714c4727ee9395f324cd2e7f331f",
+    "5d41402abc4b2a76b9719d911017c592"
+  ]
+}
